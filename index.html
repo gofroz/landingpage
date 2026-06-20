@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Hugo Henrique de Matos Frozza</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#0d6efd;
+            color:white;
+            text-align:center;
+            padding:40px 20px;
+        }
+
+        header img{
+            width:170px;
+            height:170px;
+            border-radius:50%;
+            border:5px solid white;
+            margin:20px 0;
+            object-fit:cover;
+        }
+
+        nav{
+            background:#084298;
+            padding:15px;
+        }
+
+        nav ul{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            list-style:none;
+            flex-wrap:wrap;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ffc107;
+        }
+
+        main{
+            display:flex;
+            gap:20px;
+            padding:20px;
+            max-width:1200px;
+            margin:auto;
+        }
+
+        .conteudo{
+            flex:3;
+        }
+
+        section{
+            background:white;
+            margin-bottom:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,.1);
+        }
+
+        section h2{
+            color:#0d6efd;
+            margin-bottom:15px;
+        }
+
+        ul{
+            margin-left:20px;
+        }
+
+        .projetos{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        article{
+            background:#f8f9fa;
+            border-left:5px solid #0d6efd;
+            padding:15px;
+            border-radius:8px;
+        }
+
+        aside{
+            flex:1;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,.1);
+            height:max-content;
+        }
+
+        aside h2{
+            color:#0d6efd;
+            margin-bottom:15px;
+        }
+
+        aside ul{
+            list-style:none;
+        }
+
+        aside li{
+            margin-bottom:10px;
+        }
+
+        aside a{
+            text-decoration:none;
+            color:#0d6efd;
+        }
+
+        footer{
+            background:#212529;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:20px;
+        }
+
+        @media(max-width:768px){
+
+            main{
+                flex-direction:column;
+            }
+
+            nav ul{
+                flex-direction:column;
+                align-items:center;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header>
+
+    <h1>Hugo Henrique de Matos Frozza</h1>
+
+    <p>"Transformando ideias em soluções através da tecnologia."</p>
+
+    <img src="https://avatars.githubusercontent.com/u/100031348?v=4&size=64" alt="Minha Foto">
+
+</header>
+
+<nav>
+
+    <ul>
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+    </ul>
+
+</nav>
+
+<main>
+
+<div class="conteudo">
+
+<section id="sobre">
+
+<h2>Sobre Mim</h2>
+
+<p>
+Meu nome é Hugo Henrique de Matos Frozza. Sou estudante de Análise e Desenvolvimento de Sistemas e gosto de aprender
+novas tecnologias para criar sites modernos, responsivos e funcionais.
+Estou desenvolvendo minhas habilidades em HTML, CSS e JavaScript para atuar na área de tecnologia.
+</p>
+
+</section>
+
+<section id="habilidades">
+
+<h2>Habilidades</h2>
+
+<ul>
+<li>HTML5</li>
+<li>CSS3</li>
+<li>JavaScript (básico)</li>
+<li>Lógica de Programação</li>
+<li>Git e GitHub</li>
+<li>Responsividade</li>
+</ul>
+
+</section>
+
+<section id="projetos">
+
+<h2>Projetos</h2>
+
+<div class="projetos">
+
+<article>
+
+<h3>Projeto 1 - Site de Restaurante</h3>
+
+<p>
+Desenvolvimento de um site responsivo para divulgação de um restaurante,
+com cardápio online e formulário de contato.
+</p>
+
+</article>
+
+<article>
+
+<h3>Projeto 2 - Lista de Tarefas</h3>
+
+<p>
+Aplicação para organização de tarefas utilizando HTML, CSS e JavaScript,
+permitindo adicionar e remover atividades.
+</p>
+
+</article>
+
+</div>
+
+</section>
+
+</div>
+
+<aside>
+
+<h2>Informações Extras</h2>
+
+<p><strong>Hobbies</strong></p>
+
+<ul>
+<li>📚 Leitura</li>
+<li>🎮 Jogos</li>
+<li>💻 Programação</li>
+<li>🎵 Música</li>
+</ul>
+
+<br>
+
+<p><strong>Redes</strong></p>
+
+<ul>
+<li><a href="#">GitHub</a></li>
+<li><a href="#">LinkedIn</a></li>
+<li><a href="#">Instagram</a></li>
+</ul>
+
+</aside>
+
+</main>
+
+<footer id="contato">
+
+<p>E-mail: gofroz@gmail.com</p>
+
+<p>© 2026 Hugo Henrique de Matos Frozza. Todos os direitos reservados.</p>
+
+</footer>
+
+</body>
+</html>
